@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0d12;
+  color: #ffffff;
+}
+
+.container {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 30px 15px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #30343d;
+  outline: none;
+  background: #151821;
+  color: white;
+  font-size: 15px;
+}
+
+.search-box input:focus {
+  border-color: #9945ff;
+}
+
+.search-box button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  opacity: 0.9;
+}
+
+#status {
+  text-align: center;
+  color: #a78bfa;
+  margin: 15px;
+}
+
+#error {
+  text-align: center;
+  color: #f87171;
+  margin: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(190px, 1fr)
+  );
+
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #151821;
+  border: 1px solid #282d38;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.card span {
+  display: block;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 24px;
+}
+
+.panel {
+  background: #151821;
+  border: 1px solid #282d38;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+#walletAddress {
+  word-break: break-all;
+  color: #d1d5db;
+}
+
+a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #292e39;
+  white-space: nowrap;
+}
+
+th {
+  color: #a78bfa;
+}
+
+@media (max-width: 650px) {
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+
+  .card strong {
+    font-size: 20px;
+  }
+
+  th,
+  td {
+    font-size: 12px;
+  }
+
+}
