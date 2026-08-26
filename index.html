@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Solana Wallet Checker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>🟣 Solana Wallet Checker</h1>
+    <p class="subtitle">Public blockchain information</p>
+
+    <div class="search-box">
+      <input
+        id="wallet"
+        type="text"
+        placeholder="Enter Solana wallet address"
+      >
+
+      <button id="checkBtn">
+        Check Wallet
+      </button>
+    </div>
+
+    <div id="status"></div>
+    <div id="error"></div>
+
+    <section id="dashboard" class="dashboard hidden">
+
+      <div class="cards">
+
+        <div class="card">
+          <span>SOL Balance</span>
+          <strong id="solBalance">0 SOL</strong>
+        </div>
+
+        <div class="card">
+          <span>Token Accounts</span>
+          <strong id="tokenCount">0</strong>
+        </div>
+
+        <div class="card">
+          <span>Transactions</span>
+          <strong id="txCount">0</strong>
+        </div>
+
+        <div class="card">
+          <span>Network</span>
+          <strong>Mainnet</strong>
+        </div>
+
+      </div>
+
+      <div class="panel">
+        <h2>👛 Wallet Address</h2>
+
+        <p id="walletAddress"></p>
+
+        <a
+          id="explorerLink"
+          href="#"
+          target="_blank"
+          rel="noopener">
+          View on Solana Explorer →
+        </a>
+      </div>
+
+      <div class="panel">
+
+        <h2>🪙 SPL Tokens</h2>
+
+        <div class="table-wrapper">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>Token Mint</th>
+                <th>Balance</th>
+              </tr>
+            </thead>
+
+            <tbody id="tokenTable">
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+      <div class="panel">
+
+        <h2>📜 Recent Transactions</h2>
+
+        <div class="table-wrapper">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>Signature</th>
+                <th>Slot</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody id="txTable">
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
